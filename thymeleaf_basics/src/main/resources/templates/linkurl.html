@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.com">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Link Url expression tutorial</title>
+</head>
+<body>
+<h1> HERE we learn link url expressing </h1>
+<p> its nothing just passing url in anchor tag nothing special</p>
+<br>
+<p> just remember @ tag + href + map for getMapping url (not for html file name that's for controller layer) </p>
+
+<a href="#" th:href="@{/sel_var}">modi</a>
+<a href="#" th:href="@{/th_links}">link page</a>
+
+
+<!-- link url but path catching   -->
+<!--    nothing it will just response body-->
+<!--for demo how to get varable ids -->
+<a href="#" th:href="@{/emp/{eid}(eid=${id})}">contact 2</a>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://thymeleaf.com">
+<head>
+    <meta charset="UTF-8" >
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>here we will learn conditional</title>
+</head>
+<body>
+<h1> We just know three things about conditional (not boolean)</h1>
+
+<br>
+<p>The normal if</p>
+<div>is employee rich: <span th:text="${empObj.empSalary >= 2000} ? 'yaa'"></span></div>
+
+<br>
+<p>The normal if else</p>
+<div>is employee rich: <span th:text="${empObj.empSalary >3000} ? 'yaaa' : 'na'"></span></div>
+
+<br>
+<p>sepreated if unless with th:if annotation (remember the removal so don't use ternary)</p>
+<div th:if="${empObj.empSalary >= 2000}">great</div>
+<div th:uneless="${empObj.empSalary > 3000}">bsdka garib</div>
+
+</body>
+</html>

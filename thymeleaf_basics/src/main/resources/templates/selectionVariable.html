@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+
+<!--    just variable       -->
+
+    <p>our employee of the month is <snap th:text="${employeeObj.getEmployeeName() }">lauda</snap>
+     and his mobile no is <snap th:text="${ employeeObj.getMobileNo}">45454545</snap>
+    </p>
+
+    <br>
+
+<!--    selection variable -->
+    <h1>Selection Variable</h1>
+
+    <div th:object="${employeeObj}">
+        <p>name: <snap th:text="*{employeeName}">dummy name</snap></p>
+        <p>mobile: <snap th:text="*{mobileNo}">00000</snap></p>
+    </div>
+
+
+
+</body>
+</html>
